@@ -19,11 +19,11 @@ set(BOOST_LIBRARIES
 
 set(SOURCES
     src/main.cpp
-    src/KVStore.cpp
-    src/Parser.cpp
-    src/Logger.cpp
-    src/Session.cpp
-    src/Server.cpp
+    src/core/KVStore.cpp
+    src/core/Parser.cpp
+    src/core/Logger.cpp
+    src/net/Session.cpp
+    src/net/Server.cpp
 )
 
 add_executable(${PROJECT_NAME} ${SOURCES})

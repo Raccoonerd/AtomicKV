@@ -1,4 +1,4 @@
-#include "../include/Parser.hpp"
+#include "../../include/core/Parser.hpp"
 #include <string_view>
 
 auto Parser::parse(std::string_view line) -> Command{
